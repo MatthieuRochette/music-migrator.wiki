@@ -1,5 +1,3 @@
-# Milestones
-
 This page will reflect the milestones I have in mind for the project.  
 Those already attained will be in **bold**.  
 The "possible but not sure I want to go in this direction" options will be preceded by a `(?)`.
